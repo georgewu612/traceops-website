@@ -308,10 +308,8 @@ export default function Home() {
                 <div className="text-4xl mb-6">{item.icon}</div>
                 <h3 className="text-xl font-heading font-bold mb-3 group-hover:text-primary transition-colors">{item.title}</h3>
                 <p className="text-muted-foreground mb-6">{item.desc}</p>
-                <Link href="/solutions">
-                  <a className="inline-flex items-center text-primary font-bold text-sm hover:underline">
-                    Learn more <ArrowRight className="w-4 h-4 ml-1" />
-                  </a>
+                <Link href="/solutions" className="inline-flex items-center text-primary font-bold text-sm hover:underline">
+                  Learn more <ArrowRight className="w-4 h-4 ml-1" />
                 </Link>
               </div>
             ))}
