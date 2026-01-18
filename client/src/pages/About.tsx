@@ -1,16 +1,19 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
+import { useI18n } from "@/contexts/I18nContext";
 
 export default function About() {
+  const { t } = useI18n();
+
   return (
     <div className="min-h-screen pt-20 pb-20">
       {/* Hero */}
       <section className="container py-16 md:py-24 text-center">
         <h1 className="text-4xl md:text-6xl font-heading font-bold mb-6">
-          Our Mission is <span className="text-primary">Transparency</span>
+          {t("about.title")} <span className="text-primary">{t("about.titleHighlight")}</span>
         </h1>
         <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-          We are building the digital infrastructure for the next generation of sustainable manufacturing.
+          {t("about.desc")}
         </p>
       </section>
 
@@ -19,13 +22,13 @@ export default function About() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
             <p>
-              <strong className="text-foreground">TraceOps</strong> was founded by a team of manufacturing engineers and software architects who were frustrated by the lack of modern tools for the factory floor.
+              {t("about.p1")}
             </p>
             <p>
-              Traditional ERPs are too rigid and expensive, while spreadsheets are error-prone and unscalable. We saw a need for a middle ground: a flexible, cloud-native platform that puts the operator first.
+              {t("about.p2")}
             </p>
             <p>
-              Today, TraceOps is trusted by facilities across the globe to track millions of units annually, ensuring quality, compliance, and efficiency.
+              {t("about.p3")}
             </p>
           </div>
           <div className="relative aspect-square md:aspect-auto md:h-[400px] rounded-xl overflow-hidden border border-primary/20 bg-card">
@@ -43,10 +46,10 @@ export default function About() {
         <div className="container">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {[
-              { label: "Items Tracked", value: "50M+" },
-              { label: "Facilities", value: "100+" },
-              { label: "Countries", value: "12" },
-              { label: "Uptime", value: "99.9%" }
+              { label: t("about.statsItems"), value: "50M+" },
+              { label: t("about.statsFacilities"), value: "100+" },
+              { label: t("about.statsCountries"), value: "12" },
+              { label: t("about.statsUptime"), value: "99.9%" }
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-4xl md:text-5xl font-heading font-bold text-primary mb-2">{stat.value}</div>
@@ -59,20 +62,20 @@ export default function About() {
 
       {/* Values */}
       <section className="container py-24">
-        <h2 className="text-3xl font-heading font-bold mb-12 text-center">Core Values</h2>
+        <h2 className="text-3xl font-heading font-bold mb-12 text-center">{t("about.valuesTitle")}</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
             {
-              title: "Operator First",
-              desc: "We design for the person on the floor holding the scanner, not just the executive in the boardroom."
+              title: t("about.val1Title"),
+              desc: t("about.val1Desc")
             },
             {
-              title: "Data Integrity",
-              desc: "We believe data should be immutable and transparent. No fudging numbers, no hidden edits."
+              title: t("about.val2Title"),
+              desc: t("about.val2Desc")
             },
             {
-              title: "Continuous Improvement",
-              desc: "Just like the factories we serve, we are constantly iterating and improving our platform."
+              title: t("about.val3Title"),
+              desc: t("about.val3Desc")
             }
           ].map((value, i) => (
             <div key={i} className="p-8 rounded-xl border border-border bg-card hover:border-primary/30 transition-colors">
@@ -85,12 +88,12 @@ export default function About() {
 
       {/* CTA */}
       <section className="container py-24 text-center">
-        <h2 className="text-3xl md:text-4xl font-heading font-bold mb-6">Join the Team</h2>
+        <h2 className="text-3xl md:text-4xl font-heading font-bold mb-6">{t("about.joinTitle")}</h2>
         <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-          We are always looking for talented engineers and industry experts to help us build the future of traceability.
+          {t("about.joinDesc")}
         </p>
         <Button variant="outline" size="lg" className="font-bold">
-          View Open Positions
+          {t("about.viewPositions")}
         </Button>
       </section>
     </div>

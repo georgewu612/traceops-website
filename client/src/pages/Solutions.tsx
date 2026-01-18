@@ -1,21 +1,19 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Recycle, Factory, PackageCheck } from "lucide-react";
 import { Link } from "wouter";
+import { useI18n } from "@/contexts/I18nContext";
 
 export default function Solutions() {
+  const { t } = useI18n();
+
   const solutions = [
     {
       id: "recycling",
       icon: Recycle,
-      title: "Plastic Recycling & Regeneration",
-      subtitle: "From Bale to Pellet",
-      desc: "Complete traceability for the circular economy. Track material origin, contamination levels, and yield loss through every stage of the recycling process.",
-      benefits: [
-        "PCR (Post-Consumer Recycled) Certification Support",
-        "Contamination & Yield Loss Tracking",
-        "Supplier Quality Grading",
-        "Mass Balance Calculation"
-      ],
+      title: t("solutions.recycling"),
+      subtitle: t("solutions.recyclingSub"),
+      desc: t("solutions.recyclingDesc"),
+      benefits: t("solutions.recyclingBenefits") as unknown as string[],
       color: "text-green-500",
       bg: "bg-green-500/10",
       border: "border-green-500/20"
@@ -23,15 +21,10 @@ export default function Solutions() {
     {
       id: "manufacturing",
       icon: Factory,
-      title: "General Manufacturing",
-      subtitle: "Discrete & Process Manufacturing",
-      desc: "End-to-end visibility for assembly lines. Ensure every component is accounted for and every product meets quality standards before shipping.",
-      benefits: [
-        "BOM (Bill of Materials) Consumption",
-        "WIP (Work in Progress) Tracking",
-        "OEE (Overall Equipment Effectiveness) Monitoring",
-        "Digital Batch Records"
-      ],
+      title: t("solutions.manufacturing"),
+      subtitle: t("solutions.manufacturingSub"),
+      desc: t("solutions.manufacturingDesc"),
+      benefits: t("solutions.manufacturingBenefits") as unknown as string[],
       color: "text-blue-500",
       bg: "bg-blue-500/10",
       border: "border-blue-500/20"
@@ -39,15 +32,10 @@ export default function Solutions() {
     {
       id: "logistics",
       icon: PackageCheck,
-      title: "Warehousing & Logistics",
-      subtitle: "High-Velocity Inventory",
-      desc: "Optimize your warehouse operations with real-time inventory tracking. Reduce picking errors and ensure FIFO compliance.",
-      benefits: [
-        "Location Management (Bin/Rack)",
-        "FIFO/FEFO Enforcement",
-        "Pick & Pack Verification",
-        "Automated Shipping Documents"
-      ],
+      title: t("solutions.logistics"),
+      subtitle: t("solutions.logisticsSub"),
+      desc: t("solutions.logisticsDesc"),
+      benefits: t("solutions.logisticsBenefits") as unknown as string[],
       color: "text-orange-500",
       bg: "bg-orange-500/10",
       border: "border-orange-500/20"
@@ -58,10 +46,10 @@ export default function Solutions() {
     <div className="min-h-screen pt-20 pb-20">
       <section className="container py-16 md:py-24 text-center">
         <h1 className="text-4xl md:text-6xl font-heading font-bold mb-6">
-          Industry-Specific <span className="text-primary">Solutions</span>
+          {t("solutions.title")} <span className="text-primary">{t("solutions.titleHighlight")}</span>
         </h1>
         <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-          We understand that every industry has unique traceability requirements. TraceOps is pre-configured to meet the standards of your sector.
+          {t("solutions.desc")}
         </p>
       </section>
 
@@ -90,7 +78,7 @@ export default function Solutions() {
               <div className="pt-6">
                 <Link href="/contact">
                   <Button className="font-bold">
-                    Get {solution.title.split(' ')[0]} Solution
+                    {t("solutions.getSolution")}
                   </Button>
                 </Link>
               </div>
@@ -122,13 +110,13 @@ export default function Solutions() {
         <div className="bg-primary text-primary-foreground rounded-2xl p-12 md:p-20 text-center relative overflow-hidden">
           <div className="absolute inset-0 bg-[url('/images/grid-pattern.svg')] opacity-10" />
           <div className="relative z-10">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold mb-6">Don't see your industry?</h2>
+            <h2 className="text-3xl md:text-4xl font-heading font-bold mb-6">{t("solutions.otherTitle")}</h2>
             <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
-              TraceOps is highly configurable. Our team can adapt the platform to fit your specific workflow requirements.
+              {t("solutions.otherDesc")}
             </p>
             <Link href="/contact">
               <Button size="lg" variant="secondary" className="text-lg font-bold px-8 h-14">
-                Talk to an Expert
+                {t("solutions.talkExpert")}
               </Button>
             </Link>
           </div>
