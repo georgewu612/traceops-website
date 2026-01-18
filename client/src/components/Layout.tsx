@@ -1,6 +1,6 @@
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetTitle, SheetDescription } from "@/components/ui/sheet";
 import { Menu, X, Globe } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
@@ -82,6 +82,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-full sm:w-[300px] border-l border-border bg-background/95 backdrop-blur">
+                <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
+                <SheetDescription className="sr-only">Mobile navigation menu</SheetDescription>
                 <div className="flex flex-col gap-8 mt-8">
                   <nav className="flex flex-col gap-4">
                     {navItems.map((item) => (
