@@ -176,10 +176,10 @@ export default function Home() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div>
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-6">
-              Built for the <span className="text-primary">Factory Floor</span>
+              {t("highlights.title")}
             </h2>
             <p className="text-muted-foreground text-lg mb-8">
-              A comprehensive suite of tools designed for operators, managers, and auditors.
+              {t("highlights.desc")}
             </p>
             
             <Accordion type="single" collapsible defaultValue="item-1" className="w-full">
@@ -187,26 +187,26 @@ export default function Home() {
                 {
                   id: "item-1",
                   icon: ScanLine,
-                  title: "PDA Scanning & Logistics",
-                  content: "Seamlessly handle receiving, shipping, and internal transfers with high-speed barcode/QR scanning."
+                  title: t("highlights.pda"),
+                  content: t("highlights.pdaDesc")
                 },
                 {
                   id: "item-2",
                   icon: Layers,
-                  title: "Production Traceability",
-                  content: "Map input materials to output products. Track consumption, yield, and waste in real-time."
+                  title: t("highlights.trace"),
+                  content: t("highlights.traceDesc")
                 },
                 {
                   id: "item-3",
                   icon: ShieldCheck,
-                  title: "QA & Release Management",
-                  content: "Digital inspection forms with mandatory evidence upload. Auto-block failed batches from shipping."
+                  title: t("highlights.qa"),
+                  content: t("highlights.qaDesc")
                 },
                 {
                   id: "item-4",
                   icon: BarChart3,
-                  title: "Real-time Analytics",
-                  content: "Live dashboards for inventory levels, production efficiency, and quality metrics."
+                  title: t("highlights.analytics"),
+                  content: t("highlights.analyticsDesc")
                 }
               ].map((item) => (
                 <AccordionItem key={item.id} value={item.id} className="border-primary/10">

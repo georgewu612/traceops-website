@@ -40,6 +40,18 @@ export const translations = {
     "value.qaDesc": "Enforce quality gates. Automatically freeze non-conforming batches.",
     "value.accountability": "Accountability",
     "value.accountabilityDesc": "Digital audit trails for every action. Know who, when, and where.",
+
+    // Product Highlights
+    "highlights.title": "Built for the Factory Floor",
+    "highlights.desc": "A comprehensive suite of tools designed for operators, managers, and auditors.",
+    "highlights.pda": "PDA Scanning & Logistics",
+    "highlights.pdaDesc": "Seamlessly handle receiving, shipping, and internal transfers with high-speed barcode/QR scanning.",
+    "highlights.trace": "Production Traceability",
+    "highlights.traceDesc": "Map input materials to output products. Track consumption, yield, and waste in real-time.",
+    "highlights.qa": "QA & Release Management",
+    "highlights.qaDesc": "Digital inspection forms with mandatory evidence upload. Auto-block failed batches from shipping.",
+    "highlights.analytics": "Real-time Analytics",
+    "highlights.analyticsDesc": "Live dashboards for inventory levels, production efficiency, and quality metrics.",
     
     // Footer
     "footer.desc": "End-to-end traceability platform for modern manufacturing and recycling industries.",
@@ -79,6 +91,18 @@ export const translations = {
     "value.qaDesc": "强制执行质量关卡。自动冻结不合格批次，防止流出。",
     "value.accountability": "执行责任到人",
     "value.accountabilityDesc": "所有操作均有数字审计记录。明确谁、何时、何地做了什么。",
+
+    // Product Highlights
+    "highlights.title": "专为车间现场打造",
+    "highlights.desc": "为操作员、管理者和审计员设计的一整套综合工具。",
+    "highlights.pda": "PDA 扫码与物流",
+    "highlights.pdaDesc": "通过高速条码/二维码扫描，无缝处理收货、发货和内部流转。",
+    "highlights.trace": "生产全流程追溯",
+    "highlights.traceDesc": "建立投入物料与产出产品的对应关系。实时追踪消耗、产出率和损耗。",
+    "highlights.qa": "QA 与放行管理",
+    "highlights.qaDesc": "数字化检验表单，强制上传证据。自动拦截不合格批次发货。",
+    "highlights.analytics": "实时数据分析",
+    "highlights.analyticsDesc": "实时仪表盘展示库存水平、生产效率和质量指标。",
     
     // Footer
     "footer.desc": "面向现代制造与回收行业的全流程可追溯管理平台。",

@@ -30,9 +30,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <div className="container flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 font-heading font-bold text-2xl tracking-tighter hover:opacity-90 transition-opacity">
-            <div className="w-8 h-8 bg-primary flex items-center justify-center rounded-sm">
-              <div className="w-4 h-4 border-2 border-background rounded-sm" />
-            </div>
+            <img src="/images/logo.png" alt="TraceOps Logo" className="w-8 h-8 object-contain" />
             <span className="text-foreground">Trace<span className="text-primary">Ops</span></span>
           </Link>
 
@@ -130,9 +128,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12">
             <div className="col-span-1 md:col-span-1">
               <Link href="/" className="flex items-center gap-2 font-heading font-bold text-xl tracking-tighter mb-4">
-                <div className="w-6 h-6 bg-primary flex items-center justify-center rounded-sm">
-                  <div className="w-3 h-3 border-2 border-background rounded-sm" />
-                </div>
+                <img src="/images/logo.png" alt="TraceOps Logo" className="w-6 h-6 object-contain" />
                 <span>Trace<span className="text-primary">Ops</span></span>
               </Link>
               <p className="text-sm text-muted-foreground leading-relaxed">
